@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>英语学习助手</title>
+    <link rel="stylesheet" href="/css/app.css">
+</head>
+<body>
+    <nav id="navbar" style="display:none">
+        <a href="#dashboard" class="nav-brand">📚 英语学习助手</a>
+        <div class="nav-links">
+            <a href="#dashboard">Dashboard</a>
+            <a href="#review">Learn</a>
+            <a href="#reading">Reading</a>
+            <a href="#words">Words</a>
+            <span id="nav-user" class="nav-user"></span>
+        </div>
+    </nav>
+    <main id="app"></main>
+    <div id="toast" class="toast" style="display:none"></div>
+    <script src="/js/api.js"></script>
+    <script src="/js/app.js"></script>
+    <script src="/js/login.js"></script>
+    <script src="/js/dashboard.js"></script>
+    <script src="/js/review.js"></script>
+    <script src="/js/reading.js"></script>
+    <script src="/js/reader.js"></script>
+    <script src="/js/words.js"></script>
+    <script>initApp();</script>
+</body>
+</html>

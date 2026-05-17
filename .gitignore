@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# Database
+english_learning.db
+
+# Claude
+.claude/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Data sources (downloaded from open-source)
+data/CET4_edited.txt
+data/CET6_edited.txt
+data/CET_4+6_edited.txt
+data/TOEFL_abridged.txt
+data/GRE_abridged.txt
+data/COCA_*.txt
+
+# Temp
+/tmp/
+*.tmp
